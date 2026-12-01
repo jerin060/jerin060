@@ -1,6 +1,7 @@
 <div align="center">
 
 Hi, I'm JARIN AKTHER 👋
+
 QA Engineer | Manual & Automation Testing
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EA44F&center=true&vCenter=true&width=600&lines=Finding+bugs+before+users+do;Manual+%26+Automation+Testing;Test+Cases+%7C+Bug+Reports+%7C+API+Testing" alt="Typing animation" /> 
