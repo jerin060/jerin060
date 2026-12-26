@@ -82,7 +82,7 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
       <p>• 51 test cases, all passed in the test report<br>
 • CRUD, access control and validation checks<br>
 • Data-driven tests from CSV</p>
-      <p><code>Postman</code> <code>Newman</code></p>
+      <p><code>JavaScript</code><code>Postman</code> <code>Newman</code></p>
       <a href="https://github.com/jerin060/Ecommerce-Inventory-API-Tests">View project →</a>
     </td>
         <td width="50%" valign="top">
@@ -101,30 +101,21 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
 
 <table align="center">
   <tr>
-      <td width="33%" valign="top">
-      <h4>🚖 Ride-Sharing Data Platform</h4>
-      <p>Event data pipeline <em>(in progress)</em>.</p>
-      <p>• ~964K synthetic records<br>
-• Requirements and data quality docs<br>
-• Next: ETL into PostgreSQL</p>
-      <p><code>Python</code> <code>PostgreSQL</code></p>
-      <a href="https://github.com/jerin060/Ride-Sharing-Event-Data-Platform-ETL-Pipeline">View project →</a>
-    </td>
     <td width="33%" valign="top">
       <h4>📊 Retail Analytics Dashboard</h4>
-      <p>Sales data turned into business insights.</p>
-      <p>• RFM customer segmentation<br>
-• Sales and product analysis<br>
-• Star schema dashboards</p>
+      <p>Raw sales data turned into clear business answers.</p>
+      <p>• Advanced SQL: CTEs, window and ranking functions<br>
+• Running totals, moving averages and trends<br>
+• RFM segmentation and Power BI dashboards</p>
       <p><code>SQL Server</code> <code>Power BI</code></p>
       <a href="https://github.com/jerin060/Data-Warehouse-Analysis">View project →</a>
     </td>
     <td width="33%" valign="top">
       <h4>👥 HR Analytics Dashboard</h4>
-      <p>Workforce data turned into clear insights.</p>
+      <p>Who is employed, who is leaving and what they are paid.</p>
       <p>• 8,950 employee records<br>
 • Termination and salary comparisons<br>
-• Interactive filters</p>
+• Executive and employee detail views</p>
       <p><code>Tableau</code> <code>Excel/CSV</code></p>
       <a href="https://github.com/jerin060/Human-Resource-Analytics-Dashboard-Tableau">View project →</a>
     </td>
@@ -132,7 +123,6 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
 </table>
 
 ---
-
 ## 💼 Experience
 
 <table align="center" width="100%">
