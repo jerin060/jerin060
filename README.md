@@ -37,13 +37,8 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
+![Newman](https://img.shields.io/badge/Newman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-**Data Analysis & BI**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 **Programming**
 
@@ -52,10 +47,16 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
+**Data Analysis & BI**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
 **Databases**
 
 ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 **Tools**
@@ -76,15 +77,6 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h4>🧪 SauceDemo Manual Testing</h4>
-      <p>Manual testing of an e-commerce web app.</p>
-      <p>• 130 test cases designed, 129 executed<br>
-• 20 defects logged and traced to test cases<br>
-• Smoke and regression suites</p>
-      <p><code>Manual</code> <code>Excel</code></p>
-      <a href="https://github.com/jerin060/SauceDemo-Ecommerce-Manual-Testing">View project →</a>
-    </td>
-    <td width="50%" valign="top">
       <h4>🔌 E-commerce Inventory API Tests</h4>
       <p>API testing of a product inventory backend.</p>
       <p>• 51 test cases, all passed in the test report<br>
@@ -93,6 +85,15 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
       <p><code>Postman</code> <code>Newman</code></p>
       <a href="https://github.com/jerin060/Ecommerce-Inventory-API-Tests">View project →</a>
     </td>
+        <td width="50%" valign="top">
+      <h4>🧪 SauceDemo Manual Testing</h4>
+      <p>Manual testing of an e-commerce web app.</p>
+      <p>• 130 test cases designed, 129 executed<br>
+• 20 defects logged and traced to test cases<br>
+• Smoke and regression suites</p>
+      <p><code>Manual</code> <code>Excel</code></p>
+      <a href="https://github.com/jerin060/SauceDemo-Ecommerce-Manual-Testing">View project →</a>
+    </td>
   </tr>
 </table>
 
@@ -100,6 +101,15 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
 
 <table align="center">
   <tr>
+      <td width="33%" valign="top">
+      <h4>🚖 Ride-Sharing Data Platform</h4>
+      <p>Event data pipeline <em>(in progress)</em>.</p>
+      <p>• ~964K synthetic records<br>
+• Requirements and data quality docs<br>
+• Next: ETL into PostgreSQL</p>
+      <p><code>Python</code> <code>PostgreSQL</code></p>
+      <a href="https://github.com/jerin060/Ride-Sharing-Event-Data-Platform-ETL-Pipeline">View project →</a>
+    </td>
     <td width="33%" valign="top">
       <h4>📊 Retail Analytics Dashboard</h4>
       <p>Sales data turned into business insights.</p>
@@ -118,15 +128,6 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
       <p><code>Tableau</code> <code>Excel/CSV</code></p>
       <a href="https://github.com/jerin060/Human-Resource-Analytics-Dashboard-Tableau">View project →</a>
     </td>
-    <td width="33%" valign="top">
-      <h4>🚖 Ride-Sharing Data Platform</h4>
-      <p>Event data pipeline <em>(in progress)</em>.</p>
-      <p>• ~964K synthetic records<br>
-• Requirements and data quality docs<br>
-• Next: ETL into PostgreSQL</p>
-      <p><code>Python</code> <code>PostgreSQL</code></p>
-      <a href="https://github.com/jerin060/Ride-Sharing-Event-Data-Platform-ETL-Pipeline">View project →</a>
-    </td>
   </tr>
 </table>
 
@@ -134,8 +135,24 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
 
 ## 💼 Experience
 
-**Software Engineer Intern** · White Services Technology Limited · *June 2025 – September 2025*
-Worked with the software team on development and software testing tasks.
+<table align="center" width="100%">
+  <tr>
+    <td width="70%"><b>Software Engineer Intern</b><br>White Services Technology Limited, Dhaka</td>
+    <td width="30%" align="right"><b>Jun 2025 – Sep 2025</b></td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <ul>
+        <li>Performed functional, smoke, sanity and regression testing on application features</li>
+        <li>Carried out UI, usability and cross-browser testing</li>
+        <li>Conducted exploratory testing and retesting of fixed defects</li>
+        <li>Wrote and executed test cases, and checked software quality before release</li>
+        <li>Queried and analyzed data using SQL</li>
+      </ul>
+      <p align="center"><code>Functional</code> <code>Smoke</code> <code>Sanity</code> <code>Regression</code> <code>Retesting</code> <code>Exploratory</code> <code>UI</code><code>Cross-browser</code> <code>SQL</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -188,7 +205,7 @@ Worked with the software team on development and software testing tasks.
 | 2024 | 🔬 Participation · NDUB Research Fair | [View](https://drive.google.com/file/d/1gyjJse-98bwKHTrBYGlAsUoMX7IOpYpB/view?usp=sharing) |
 | 2023 | 🥈 1st Runner-Up · NDUB Intra University Project Show | [View](https://drive.google.com/file/d/1RNMfYpDM0wd2mTvtHdO6GKUk-wJ5EFxm/view?usp=sharing) |
 | 2021 | 🏅 Runner-Up · NDUB Project Show (Hardware) | [View](https://drive.google.com/file/d/1VdOJt0ifwC1BuL6pP_H1CPV01l1IYM4I/view?usp=sharing) |
-| — | 📜 Data Science & Machine Learning with Python · Ostad | [View](https://drive.google.com/file/d/1ceURLqe0lNj67FeDTMwLV5MHFYKZT7r6/view?usp=sharing) |
+| 2025 | 📜 Data Science & Machine Learning with Python · Ostad | [View](https://drive.google.com/file/d/1ceURLqe0lNj67FeDTMwLV5MHFYKZT7r6/view?usp=sharing) |
 
 </div>
 
@@ -196,10 +213,14 @@ Worked with the software team on development and software testing tasks.
 
 ## 🌟 Leadership
 
-**Secretary of Media & Publications** · NDUB Computer Club · [View](https://drive.google.com/file/d/1z4gpa3o3-Svqt5fP6cLyRnronITf943o/view?usp=sharing)
-Managed paperwork, conducted meetings, hosted seminars and coordinated with faculty.
+<div align="center">
 
-**Organizing Member** · NDUBCC E-Sports Tournaments 2022 · [View](https://drive.google.com/file/d/152XvfH-DUeEhitFSxcHcBpznQ6YTu8XT/view?usp=sharing)
+| Role | Organization | Year | Link |
+|---|---|---|---|
+| **Secretary of Media & Publications** | NDUB Computer Club | 2023 – 2024 | [View](https://drive.google.com/file/d/1z4gpa3o3-Svqt5fP6cLyRnronITf943o/view?usp=sharing) |
+| **Organizing Member** | NDUBCC E-Sports Tournaments | 2022 | [View](https://drive.google.com/file/d/152XvfH-DUeEhitFSxcHcBpznQ6YTu8XT/view?usp=sharing) |
+
+</div>
 
 ---
 
