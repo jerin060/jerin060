@@ -9,18 +9,16 @@
 ![Manual Testing](https://img.shields.io/badge/Manual%20Testing-1f6feb?style=flat-square)
 ![API Testing](https://img.shields.io/badge/API%20Testing-ff6c37?style=flat-square)
 ![Performance](https://img.shields.io/badge/Performance-d22128?style=flat-square)
-![Data Analysis](https://img.shields.io/badge/Data%20Analysis-2ea44f?style=flat-square)
+![Data Analysis](https://img.shields.io/badge/Automation%20Testing-2ea44f?style=flat-square)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Dhaka%2C%20BD-brightgreen?style=flat-square)
 
 </div>
 
 ---
 
-## 🧑‍💼 About Me
+## Professional Summary
 
-**Software Quality Assurance (SQA) Engineer** with a B.Sc. in Computer Science & Engineering and internship experience in software development and testing. I design clear **test cases**, write **bug reports** developers can act on, test **APIs** with Postman, run **performance tests** with JMeter, and validate backend data with **SQL**. My analytics background helps me catch data issues that surface-level testing misses.
-
-I'm focused on **shipping reliable software**, **catching defects early**, and **building test suites that teams can trust**.
+**Software Quality Assurance (SQA) Engineer** skilled in **manual, API and automation testing**, with a B.Sc. in Computer Science & Engineering and internship experience in software development and testing. I design test cases, report defects, automate UI and API tests with **Playwright**, **pytest**, **Postman** and **Newman**, run performance tests with **JMeter**, and validate data with **SQL**.
 
 ---
 
@@ -32,6 +30,11 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![TestRail](https://img.shields.io/badge/TestRail-65C179?style=for-the-badge&logo=testrail&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-107C41?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+**Automation Testing**
+
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 **API & Performance Testing**
 
@@ -72,27 +75,72 @@ I'm focused on **shipping reliable software**, **catching defects early**, and *
 
 ## 🚀 Projects
 
-### Software Testing
+### Automation Testing
 
-<table align="center">
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h4>🔌 E-commerce Inventory API Tests</h4>
+    <td>
+      <h4>E-commerce UI and API Test Automation</h4>
+      <p>UI and API automation framework for a demo e-commerce shop.</p>
+      <ul>
+        <li>45 tests (18 UI, 27 API), all passed in a local run</li>
+        <li>Page Object Model and data-driven testing</li>
+        <li>AI-assisted development with GitHub Actions CI and reports</li>
+      </ul>
+      <p><code>Python</code> <code>pytest</code> <code>Playwright</code> <code>GitHub Actions</code></p>
+      <a href="https://github.com/jerin060/E-commerce-UI-and-API-Test-Automation">View project →</a>
+    </td>
+  </tr>
+</table>
+
+### API Testing
+
+<table width="100%">
+  <tr>
+    <td>
+      <h4>E-commerce Inventory API Tests</h4>
       <p>API testing of a product inventory backend.</p>
-      <p>• 51 test cases, all passed in the test report<br>
-• CRUD, access control and validation checks<br>
-• Data-driven tests from CSV</p>
-      <p><code>JavaScript</code><code>Postman</code> <code>Newman</code></p>
+      <ul>
+        <li>51 test cases, all passed in the test report</li>
+        <li>CRUD, access control and validation checks</li>
+        <li>Data-driven tests from CSV</li>
+      </ul>
+      <p><code>Postman</code> <code>Newman</code> <code>JavaScript</code></p>
       <a href="https://github.com/jerin060/Ecommerce-Inventory-API-Tests">View project →</a>
     </td>
-        <td width="50%" valign="top">
-      <h4>🧪 SauceDemo Manual Testing</h4>
-      <p>Manual testing of an e-commerce web app.</p>
-      <p>• 130 test cases designed, 129 executed<br>
-• 20 defects logged and traced to test cases<br>
-• Smoke and regression suites</p>
-      <p><code>Manual</code> <code>Excel</code></p>
+  </tr>
+</table>
+
+### Manual Testing
+
+<table width="100%">
+  <tr>
+    <td>
+      <h4>SauceDemo E-commerce Manual Testing</h4>
+      <p>Manual testing of an e-commerce web application.</p>
+      <ul>
+        <li>130 test cases designed, 129 executed</li>
+        <li>20 defects logged and traced to test cases</li>
+        <li>Smoke and regression suites</li>
+      </ul>
+      <p><code>Manual Testing</code> <code>Excel</code></p>
       <a href="https://github.com/jerin060/SauceDemo-Ecommerce-Manual-Testing">View project →</a>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td>
+      <h4>Daraz Manual Test Case Suite</h4>
+      <p>Test design for the main customer journey on the Daraz e-commerce website.</p>
+      <ul>
+        <li>8 modules, 46 test scenarios and 70+ test cases, from registration to payment</li>
+        <li>Positive, negative and boundary coverage with linked test data</li>
+        <li>Equivalence partitioning, boundary value analysis and error guessing</li>
+      </ul>
+      <p><code>Manual Testing</code> <code>Excel</code> <code>Test Design</code></p>
+      <a href="https://github.com/jerin060/daraz-manual-test-cases">View project →</a>
     </td>
   </tr>
 </table>
